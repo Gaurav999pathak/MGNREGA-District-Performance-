@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "key": "BR-Patna",
+      "data": {
+        "jobs_demanded": "12,345",
+        "persondays": "45,678",
+        "funds": "1,23,45,678"
+      }
+    },
+    {
+      "key": "BR-Gaya",
+      "data": {
+        "jobs_demanded": "8,901",
+        "persondays": "32,100",
+        "funds": "80,90,123"
+      }
+    },
+    {
+      "key": "UP-Lucknow",
+      "data": {
+        "jobs_demanded": "10,200",
+        "persondays": "40,500",
+        "funds": "95,00,000"
+      }
+    }
+  ]
+}
